@@ -1,0 +1,40 @@
+{
+  "info": {
+    "_postman_id": "43d682fd-2ecf-4d17-9cf7-d65b6d7977ca",
+    "name": "RenderUnitTest",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "5998202"
+  },
+  "item": [
+    {
+      "name": "SendHTTPRequest",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "test data",
+          "options": {
+            "raw": {
+              "language": "text"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://bw6-httpservice.onrender.com:443",
+          "protocol": "https",
+          "host": [
+            "bw6-httpservice",
+            "onrender",
+            "com"
+          ],
+          "port": "443"
+        }
+      },
+      "response": []
+    }
+  ]
+}
